@@ -1,2 +1,2 @@
-def hello_world(message):
+def hello_q(message):
     return "From Q: {message}".format(message=message)
